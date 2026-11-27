@@ -115,8 +115,7 @@ class StateSpace:
         U_parallel = self.buildObservability_Juang(Hu @ parallel_operator, Hy @ parallel_operator)
         U_combined = np.hstack((U_parallel, U_orthogonal))
 
-        # return self.buildTruncatedSVD(U_combined)[0]
-        return U_combined
+        return self.buildTruncatedSVD(U_combined)[0]
     
     def buildObservability_and_InitialState(self):
         if self.observabilityMethod == 'Naishadham':
