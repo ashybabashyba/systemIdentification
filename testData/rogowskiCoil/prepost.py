@@ -16,10 +16,6 @@ except ImportError:
     from sippy_unipi import system_identification
     from system_identification_wrapper import SystemIdentificationWrapper
     from system_identification import StateSpace
-    from kalman_filters import KalmanProcessing
-
-    from ok_filter_identification import ObserverKalmanFilterIdentification
-    from filter_identification_wrapper import FilterIdentificationWrapper
 
 
 from sippy_unipi import functionset as fset
